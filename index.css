@@ -1,0 +1,35 @@
+.anime-card {
+    width: 200px;
+    background: #222;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+.anime-card img {
+    width: 100%;
+}
+.bty{
+    padding: 10px 10px;
+}
+.anime-list{
+   display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 20px;
+}
+#search {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .image-wrapper, .info-wrapper {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,12 @@
+.anime-list{
+   display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 20px;
+   
+}
+.vvv{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 900;
+    color: rgb(4, 0, 255);
+}
